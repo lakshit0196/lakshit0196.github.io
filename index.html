@@ -1,196 +1,217 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Lakshit Aggarwal | Staff Frontend Engineer</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Staff Frontend Engineer specializing in scalable web architecture, performance optimization, and distributed systems.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lakshit Aggarwal | Staff Frontend Engineer</title>
 
-  <style>
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #0f172a;
-      color: #f1f5f9;
-      line-height: 1.6;
+<style>
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #ffffff;
+    color: #111;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 60px 25px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 25px;
+}
+
+.profile-info h1 {
+    margin: 0;
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+
+.profile-info .role {
+    font-size: 16px;
+    color: #555;
+    margin-top: 6px;
+}
+
+.profile-info .contact {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.contact a {
+    margin-right: 18px;
+    text-decoration: none;
+    color: #0f172a;
+    font-weight: 500;
+}
+
+.photo img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    margin-top: 70px;
+    font-size: 18px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+.section {
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.highlight {
+    font-weight: 600;
+}
+
+.case {
+    margin-bottom: 35px;
+}
+
+.case-title {
+    font-weight: 600;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 18px;
+    background: #111;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.footer {
+    margin-top: 100px;
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+}
+
+/* Subtle Fade Animation */
+.fade {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
     }
 
-    .container {
-      max-width: 1000px;
-      margin: auto;
-      padding: 40px 20px;
+    .photo {
+        margin-top: 20px;
     }
-
-    h1 {
-      font-size: 42px;
-      margin-bottom: 5px;
-    }
-
-    h2 {
-      margin-top: 60px;
-      font-size: 22px;
-      border-bottom: 1px solid #334155;
-      padding-bottom: 8px;
-      color: #38bdf8;
-    }
-
-    .tagline {
-      font-size: 18px;
-      color: #94a3b8;
-      margin-bottom: 20px;
-    }
-
-    .highlight {
-      color: #38bdf8;
-      font-weight: 600;
-    }
-
-    .card {
-      margin-top: 20px;
-      padding: 22px;
-      background: #1e293b;
-      border-radius: 10px;
-    }
-
-    .project {
-      margin-bottom: 30px;
-    }
-
-    .project-title {
-      font-weight: 600;
-      font-size: 18px;
-      color: #38bdf8;
-      margin-bottom: 8px;
-    }
-
-    a {
-      color: #38bdf8;
-      text-decoration: none;
-    }
-
-    .contact a {
-      margin-right: 15px;
-    }
-
-    .footer {
-      margin-top: 80px;
-      font-size: 14px;
-      color: #64748b;
-      text-align: center;
-    }
-  </style>
+}
+</style>
 </head>
 
 <body>
 
-  <div class="container">
-    
-    <h1>Lakshit Aggarwal</h1>
-    <div class="tagline">
-      Staff Frontend Engineer • Scalable Web Architecture • Performance Engineering
+<div class="container">
+
+<header class="fade">
+    <div class="profile-info">
+        <h1>LAKSHIT AGGARWAL</h1>
+        <div class="role">
+            Staff Frontend Engineer | Scalable Web Architecture | Performance Engineering
+        </div>
+        <div class="contact">
+            <a href="mailto:lakshit0196@gmail.com">Email</a>
+            <a href="tel:+918901487886">Phone</a>
+            <a href="https://linkedin.com/in/lakshit-aggarwal" target="_blank">LinkedIn</a>
+            <a href="https://github.com/lakshit0196" target="_blank">GitHub</a>
+        </div>
+        <a href="Lakshit_Aggarwal_Resume.pdf" class="btn" target="_blank">Download Resume</a>
+    </div>
+    <div class="photo">
+        <img src="profile.jpeg" alt="Lakshit Aggarwal">
+    </div>
+</header>
+
+<h2 class="fade">Professional Summary</h2>
+<div class="section fade">
+    Staff Frontend Engineer with 8+ years architecting large-scale, high-performance web applications 
+    across fintech, telecom, logistics, and enterprise domains. Delivered <span class="highlight">30% latency reduction</span> 
+    and <span class="highlight">20% engineering velocity improvement</span> through platform-driven frontend architecture, 
+    performance budgets, and design system standardization.
+</div>
+
+<h2 class="fade">Architecture Case Highlights</h2>
+<div class="section fade">
+
+    <div class="case">
+        <div class="case-title">Enterprise Legal Platform – Architecture Ownership</div>
+        Designed scalable React SPA using modular architecture and micro-frontends.
+        Introduced performance budgets and API optimization strategy reducing system latency by 30%.
     </div>
 
-    <div class="contact">
-      <a href="mailto:lakshit0196@gmail.com">Email</a>
-      <a href="https://linkedin.com/in/lakshit-aggarwal" target="_blank">LinkedIn</a>
-      <a href="https://github.com/lakshit0196" target="_blank">GitHub</a>
+    <div class="case">
+        <div class="case-title">Real-Time Trading Dashboards – LSEG</div>
+        Led frontend architecture for streaming financial dashboards handling high-frequency data.
+        Implemented RxJS-based streaming pipelines and global CDN optimization.
     </div>
 
-    <h2>About Me</h2>
-    <div class="card">
-      I am a <span class="highlight">Staff Frontend Engineer</span> with 8+ years of experience designing 
-      scalable, high-performance web platforms across fintech, telecom, logistics, energy, and enterprise domains.
-      <br><br>
-      I specialize in <span class="highlight">large-scale SPA architecture, micro-frontends, real-time systems, 
-      distributed API integrations, and performance optimization</span>.
-      <br><br>
-      Key Impact:
-      <ul>
-        <li>30% reduction in platform latency</li>
-        <li>20% increase in engineering velocity via reusable design systems</li>
-        <li>Real-time systems handling millions of daily transactions</li>
-      </ul>
+    <div class="case">
+        <div class="case-title">Live Logistics Tracking – Delhivery</div>
+        Built WebSocket-driven distributed real-time tracking system supporting millions of daily transactions.
     </div>
 
-    <h2>Core Expertise</h2>
-    <div class="card">
-      <strong>Frontend Architecture:</strong> Large-Scale SPA Design, Micro-Frontends, Design Systems, Platform Engineering<br><br>
-      <strong>Performance & Scalability:</strong> Core Web Vitals, Performance Budgets, CDN Optimization, CloudFront<br><br>
-      <strong>Real-Time Systems:</strong> WebSockets, Streaming Data, Low-Latency UI Updates<br><br>
-      <strong>Stack:</strong> React, Angular, TypeScript, Redux, RxJS, React Query, Node.js, AWS, Docker
+    <div class="case">
+        <div class="case-title">Energy & Utility Workflow Platform – ENGIE</div>
+        Architected state orchestration layer using XState and React Query for complex distributed APIs.
     </div>
 
-    <h2>Key Projects & Case Highlights</h2>
-    <div class="card">
-
-      <div class="project">
-        <div class="project-title">Enterprise Legal Services Platform – Trajector</div>
-        Architected scalable React SPA modules for high-traffic enterprise system. 
-        Introduced performance budgets and API optimizations reducing latency by 30%.
-        Implemented experimentation framework using feature flags and A/B testing.
-      </div>
-
-      <div class="project">
-        <div class="project-title">Real-Time Trading & Compliance Dashboards – LSEG</div>
-        Led Angular frontend architecture for real-time trading dashboards handling 
-        high-frequency streaming market data. Implemented RxJS-driven pipelines and 
-        optimized global performance via AWS CloudFront.
-      </div>
-
-      <div class="project">
-        <div class="project-title">Telco Provisioning Platform – Bell Canada</div>
-        Built enterprise-grade Angular modules for telecom operations and customer provisioning workflows.
-        Designed reusable UI component library adopted across teams.
-      </div>
-
-      <div class="project">
-        <div class="project-title">Live Logistics Tracking Platform – Delhivery</div>
-        Developed WebSocket-based real-time tracking dashboards supporting millions of 
-        daily logistics transactions. Improved streaming reliability and UI responsiveness.
-      </div>
-
-      <div class="project">
-        <div class="project-title">Energy & Utility Management System – ENGIE North America</div>
-        Built complex workflow-driven React modules using XState and React Query for 
-        distributed API orchestration and sustainability reporting systems.
-      </div>
-
-      <div class="project">
-        <div class="project-title">Commercial Battery Configuration Planner – Tesvolt</div>
-        Developed interactive configuration planner for enterprise battery storage systems 
-        with dynamic state management and real-time calculation logic.
-      </div>
-
-      <div class="project">
-        <div class="project-title">Creative Asset Management Tool – NBCUniversal</div>
-        Built asset approval and workflow management system integrating AWS S3 and SES 
-        for email notifications and distributed media workflows.
-      </div>
-
-      <div class="project">
-        <div class="project-title">Legacy System Modernization – IEC Transcript Project</div>
-        Led migration from legacy architecture to modern Angular SPA improving maintainability 
-        and performance across enterprise education platform.
-      </div>
-
-      <div class="project">
-        <div class="project-title">Mobile Deployment Management Dashboard – LEGIC</div>
-        Designed enterprise dashboard for managing orders, credentials, and mobile deployment pipelines.
-      </div>
-
+    <div class="case">
+        <div class="case-title">NBCUniversal Asset Management</div>
+        Designed enterprise workflow system integrating AWS S3 & SES with CI/CD automation.
     </div>
 
-    <h2>What I Care About</h2>
-    <div class="card">
-      Clean architecture. Scalable distributed systems. Performance-first engineering. 
-      Data-driven experimentation. Long-term maintainability and platform thinking.
-    </div>
+</div>
 
-    <div class="footer">
-      © 2026 Lakshit Aggarwal | Built with GitHub Pages
-    </div>
+<h2 class="fade">Core Strengths</h2>
+<div class="section fade">
+    • Large-Scale SPA Architecture  
+    • Micro-Frontend Systems  
+    • Real-Time Streaming Applications  
+    • Performance Optimization (Core Web Vitals, Lighthouse)  
+    • Distributed Systems Integration  
+    • Technical Roadmaps & Architecture Reviews  
+    • CI/CD & Engineering Standards  
+</div>
 
-  </div>
+<div class="footer fade">
+    © 2026 Lakshit Aggarwal | Staff Frontend Engineer
+</div>
+
+</div>
 
 </body>
 </html>
